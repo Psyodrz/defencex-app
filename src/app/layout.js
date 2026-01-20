@@ -16,6 +16,9 @@ const geistMono = Geist_Mono({
 export const metadata = {
   title: "DefenceX | National Talent Integration",
   description: "Connecting senior professionals with high-impact roles in Bharat's industrial base.",
+  icons: {
+    icon: '/logo.png',
+  },
 };
 
 export default function RootLayout({ children }) {
